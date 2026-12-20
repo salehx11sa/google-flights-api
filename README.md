@@ -85,8 +85,6 @@ Riyadh → Dubai, one-way, every day from 1 Feb to 1 May 2027, one flight per da
 - Times are the airport's local time.
 - Round-trip prices are the total for the trip; the rows list the outbound flights.
 
-More guides: [How to find the cheapest day to fly with a Google Flights scraper](https://dev.to/saleh_sa/how-to-find-the-cheapest-day-to-fly-with-a-google-flights-scraper-json-any-route-4g2o)
-
 ## License
 
 MIT for the example code in this repo. The scraper itself runs on Apify under its own terms.
